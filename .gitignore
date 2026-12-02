@@ -1,0 +1,10 @@
+# Caché de Godot (se regenera sola)
+.godot/
+/android/
+
+# Exportaciones
+/builds/
+
+# Nunca subir claves de firma
+*.keystore
+*.jks

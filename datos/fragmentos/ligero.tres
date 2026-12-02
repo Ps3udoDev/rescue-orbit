@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DatosFragmento" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://datos/clases/datos_fragmento.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+radio = 10.0
+velocidad = 260.0
+gravedad = 140.0
+vida = 10.0
+color = Color(1, 0.55, 0.35, 1)

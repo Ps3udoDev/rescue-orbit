@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DatosFragmento" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://datos/clases/datos_fragmento.gd" id="1"]
+[ext_resource type="Resource" path="res://datos/fragmentos/ligero.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+radio = 26.0
+velocidad = 120.0
+gravedad = 0.0
+vida = 20.0
+color = Color(0.85, 0.35, 0.6, 1)
+se_divide_en = ExtResource("2")
+cantidad_division = 2
+angulo_division_grados = 35.0
